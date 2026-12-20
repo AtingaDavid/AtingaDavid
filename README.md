@@ -75,7 +75,7 @@ I use household panels, field experiments and satellite climate data to study ho
 
 ### 🎓 Education
 
-- **PhD in Economics**, The University of Tokyo, Japan (2024). *Weather Shocks, Technology Adoption, and Agricultural Transformation in Sub-Saharan Africa*
+- **PhD in Economics**, The University of Tokyo, Japan (2024). 
 - **MPhil in Agricultural Economics**, University for Development Studies, Ghana (2019)
 - **BA in Integrated Development Studies** (Economics & Entrepreneurship Development), University for Development Studies, Ghana (2013)
 
