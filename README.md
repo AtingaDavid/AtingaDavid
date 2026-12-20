@@ -1,4 +1,4 @@
-# David Atinga, PhD
+# David Atinga
 
 **Applied Economist · Agricultural & Development Economics · Impact Evaluation · Survey Data Systems**
 
