@@ -1,126 +1,95 @@
-# 👋 Hello, I'm David Atinga
+# David Atinga, PhD
 
-I'm an applied economist with over 5 years of experience in applied research, impact evaluation, and consulting. My expertise lies in leveraging data-driven approaches to inform policy and development strategies, particularly within the agricultural sector. I have a strong background in Agricultural Economics, Development Economics, and Policy Analysis, where I apply advanced econometric techniques to tackle complex socio-economic issues.
+**Applied Economist · Agricultural & Development Economics · Impact Evaluation · Survey Data Systems**
 
-## 🔬 What I Do
+I use household panels, field experiments and satellite climate data to study how farmers in Sub-Saharan Africa respond to weather shocks, adopt and abandon technologies, and move out of poverty. PhD in Economics, University of Tokyo (MEXT Scholar), with 10+ years of field research in Ghana for JICA, USAID, FAO, IFPRI, IITA/CGIAR, AGRA, WFP and UKAID/DFID.
 
-### **Research & Development**
-I specialize in applied microeconomics, focusing on:
-- **Project Evaluation:** Assessing the effectiveness and impact of development projects, with an emphasis on agricultural interventions and technology adoption.
-- **Policy Analysis:** Evaluating policy frameworks to provide actionable insights that enhance economic outcomes for rural communities and smallholder farmers.
+[![Portfolio](https://img.shields.io/badge/Portfolio-davidatinga.netlify.app-1f4e3d?style=flat-square)](https://davidatinga.netlify.app/)
+[![Consultancy](https://img.shields.io/badge/Consultancy-atingasurvey.netlify.app-b8860b?style=flat-square)](https://atingasurvey.netlify.app/)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=jdGp7Q4AAAAJ)
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0002--3281--3175-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-3281-3175)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-David--Atinga-00CCBB?style=flat-square&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/David-Atinga)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-atingadavid-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atingadavid)
 
-### **Survey Design & Data Management**
-I have extensive experience in:
-- **Designing Surveys:** Crafting surveys that accurately capture the socio-economic realities of target populations, particularly in developing regions.
-- **Data Management & Analysis:** Ensuring the integrity and quality of data, utilizing tools like Stata, R, and SPSS to conduct rigorous statistical analysis and derive meaningful insights.
-
-### **Program Evaluation**
-Over the years, I've contributed to several international development projects, where I:
-- **Evaluated Programs:** Conducted comprehensive evaluations to measure the success and sustainability of programs, offering recommendations for improvement.
-- **Managed Field Teams:** Recruited, trained, and supervised field staff to ensure the accurate collection and analysis of data in challenging environments.
-
-## 📚 Academic Background
-My academic journey reflects my commitment to advancing knowledge in economics and development:
-- **PhD in Economics** | The University of Tokyo, Japan  
-  Focus: Applied Microeconomics, Agricultural Development, and Policy Analysis.
-- **MPhil in Agricultural Economics** | University for Development Studies, Ghana  
-  Focus: Agricultural Technology Adoption, Market Participation, and Resource Economics.
-- **BA in Economics & Entrepreneurship Development** | University for Development Studies, Ghana  
-  Focus: Economic Analysis, Entrepreneurship, and Development Studies.
-
-## 📈 Current Focus
-My current research revolves around the intersection of climate change and agriculture:
-- **Climate Change Impacts:** I am investigating how severe weather patterns affect agricultural productivity, with a focus on the decision-making processes of smallholder farmers in Sub-Saharan Africa.
-- **Technology Adoption:** Exploring the drivers and barriers to the adoption and disadoption of agricultural technologies in response to environmental challenges.
-- **Sustainable Agricultural Practices:**  Sustainable Agricultural Practices and Carbon Dioxide Concentration
-
-## 🌐 Explore More
-To dive deeper into my work, publications, and ongoing projects, please visit my [portfolio](https://atingad.netlify.app/). Here, you'll find detailed information about my research, consulting engagements, and contributions to the field of development economics.
+| 10+ years of field research | 500+ villages surveyed | 5 peer-reviewed papers | 15+ projects training enumerators |
+|:---:|:---:|:---:|:---:|
 
 ---
 
-Feel free to reach out if you're interested in collaboration or have any inquiries!
+### 🔬 Research
 
+- **Climate shocks and farm decisions:** how severe weather shifts fertilizer use, input investment, yields and technology disadoption among smallholder rice farmers.
+- **Agricultural transformation:** weather, market access and structural change of rural economies, using LSMS-ISA panels for Ethiopia, Nigeria and Uganda (90,000+ household observations) linked to satellite, price and conflict data.
+- **Food security and welfare:** weather shocks and diets, food hardship and schooling, household energy poverty, rural credit.
 
-<!--
-**AtingaDavid/AtingaDavid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Methods:** panel fixed effects · DiD · IV/2SLS · ANCOVA · PSM · RD · choice experiments · spatial spillovers · RCT field coordination
 
-Here are some ideas to get you started:
+### 📄 Publications
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- **Atinga, D.**, Awuni, J. A., & Sakurai, T. (2024). Analyzing the effect of severe weather on farmers' fertilizer usage and input investment amidst decreasing productivity in single-season agroecosystems. *Frontiers in Environmental Economics*, 3. [doi](https://doi.org/10.3389/frevc.2024.1360513)
+- Amfo, B., Ali, E. B., & **Atinga, D.** (2021). Climate change, soil water conservation, and productivity: Evidence from cocoa farmers in Ghana. *Agricultural Systems*, 191. [doi](https://doi.org/10.1016/j.agsy.2021.103172)
+- Martey, E., Etwire, P. M., **Atinga, D.**, & Yevu, M. (2021). Household energy choice for cooking among the time and consumption poor in Ghana. *Energy*, 226. [doi](https://doi.org/10.1016/j.energy.2021.120408)
+- Martey, E., Etwire, P. M., & **Atinga, D.** (2021). To attend or not to attend: Examining the relationship between food hardship, school attendance and education expenditure. *International Journal of Educational Development*, 80. [doi](https://doi.org/10.1016/j.ijedudev.2020.102304)
+- Sulemana, S., Ayambila, S., & **Atinga, D.** (2017). Factors influencing access to credits among micro and small agro-based enterprises in the Tamale Metropolis, Ghana. *Journal of Economics, Management and Trade*, 20(3). [doi](https://doi.org/10.9734/JEMT/2017/39154)
 
-***********************************
-##### OPTION 1
-***********************************
-# 👋 Hello, I'm David Atinga
+<details>
+<summary><b>Working papers and conference presentations</b></summary>
 
-I'm an applied economist with over 5 years of experience in applied research, impact evaluation, and consulting. My expertise lies in leveraging data-driven approaches to inform policy and development strategies, particularly within the agricultural sector. I have a strong background in Agricultural Economics, Development Economics, and Policy Analysis, where I apply advanced econometric techniques to tackle complex socio-economic issues.
+**Working papers**
+- Weather matters: Going beyond productivity decline, from technology adoption to disadoption *(job market paper)*
+- Weather shocks and household food security: food share, dietary diversity and consumption by source
+- Climate change and employment dynamics: sectoral transitions in East and West Africa
+- Weather shocks, market access and the structural change of agriculture in Ethiopia, Nigeria and Uganda
 
-## 🔬 What I Do
+**Conference presentations**
+- All African Symposium on Climate Change Adaptation, ICCIRP (2023)
+- 7th African Conference of Agricultural Economists, AAAE (2023)
+- 11th Asian Society of Agricultural Economists International Conference (2022)
 
-### **Research & Development**
-I specialize in applied microeconomics, focusing on:
-- **Project Evaluation:** Assessing the effectiveness and impact of development projects, with an emphasis on agricultural interventions and technology adoption.
-- **Policy Analysis:** Evaluating policy frameworks to provide actionable insights that enhance economic outcomes for rural communities and smallholder farmers.
+</details>
 
-### **Survey Design & Data Management**
-I have extensive experience in:
-- **Designing Surveys:** Crafting surveys that accurately capture the socio-economic realities of target populations, particularly in developing regions.
-- **Data Management & Analysis:** Ensuring the integrity and quality of data, utilizing tools like Stata, R, and SPSS to conduct rigorous statistical analysis and derive meaningful insights.
+### 🌍 Experience highlights
 
-### **Program Evaluation**
-Over the years, I've contributed to several international development projects, where I:
-- **Evaluated Programs:** Conducted comprehensive evaluations to measure the success and sustainability of programs, offering recommendations for improvement.
-- **Managed Field Teams:** Recruited, trained, and supervised field staff to ensure the accurate collection and analysis of data in challenging environments.
+- **Data Quality Officer**, Sambus Geospatial, Tree Crops Diversification Project (Ghana–World Bank, COCOBOD), 2025–present. M&E information system and data quality framework.
+- **Independent Survey Research & Data Infrastructure Consultant**, 2024–present ([Atinga Survey Research](https://atingasurvey.netlify.app/)).
+- **PhD Researcher and Graduate Tutor**, University of Tokyo, 2021–2024. Led a 108-village panel survey with 30+ field staff.
+- **Field Research Coordinator**, UDS / JICA / University of Tokyo, 2017–2021. On-the-ground coordinator for a JICA randomized controlled trial.
+- **Earlier evaluations and surveys** for USAID, FAO and MoFA, AGRA, IITA, IPA, UKAID/DFID and the Ghana Statistical Service.
 
-## 📚 Academic Background
-My academic journey reflects my commitment to advancing knowledge in economics and development:
-- **PhD in Economics** | The University of Tokyo, Japan  
-  Focus: Applied Microeconomics, Agricultural Development, and Policy Analysis.
-- **MPhil in Agricultural Economics** | University for Development Studies, Ghana  
-  Focus: Agricultural Technology Adoption, Market Participation, and Resource Economics.
-- **BA in Economics & Entrepreneurship Development** | University for Development Studies, Ghana  
-  Focus: Economic Analysis, Entrepreneurship, and Development Studies.
+### 🛠️ Survey research & data systems
 
-## 📈 Current Focus
-My current research revolves around the intersection of climate change and agriculture:
-- **Climate Change Impacts:** I am investigating how severe weather patterns affect agricultural productivity, with a focus on the decision-making processes of smallholder farmers in Sub-Saharan Africa.
-- **Technology Adoption:** Exploring the drivers and barriers to the adoption and disadoption of agricultural technologies in response to environmental challenges.
+- Set up and host World Bank **Survey Solutions** servers (Oracle Cloud, AWS); CAPI/CAWI/CATI surveys of up to 5,000 interviews.
+- Built an **R + PostgreSQL + Metabase** pipeline that uses paradata to flag interviewer risk and possible fraud, rebuilt by **GitHub Actions** ([demo on simulated data](https://atingasurvey.netlify.app/paradata-report)).
+- Pull CHIRPS and ERA5-Land data in **Google Earth Engine** and link it to household surveys.
 
-## 🌐 Explore More
-To dive deeper into my work, publications, and ongoing projects, please visit my [portfolio](https://atingad.netlify.app/). Here, you'll find detailed information about my research, consulting engagements, and contributions to the field of development economics.
+![Stata](https://img.shields.io/badge/Stata-1a5f91?style=flat-square)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![Google Earth Engine](https://img.shields.io/badge/Google%20Earth%20Engine-34A853?style=flat-square&logo=google&logoColor=white)
+![Survey Solutions](https://img.shields.io/badge/Survey%20Solutions-002244?style=flat-square)
+![ODK](https://img.shields.io/badge/ODK-1F4E79?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=flat-square&logo=metabase&logoColor=white)
+![SPSS](https://img.shields.io/badge/SPSS-052FAD?style=flat-square)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+### 🎓 Education
+
+- **PhD in Economics**, The University of Tokyo, Japan (2024). *Weather Shocks, Technology Adoption, and Agricultural Transformation in Sub-Saharan Africa*
+- **MPhil in Agricultural Economics**, University for Development Studies, Ghana (2019)
+- **BA in Integrated Development Studies** (Economics & Entrepreneurship Development), University for Development Studies, Ghana (2013)
+
+<details>
+<summary><b>Awards, certificates and service</b></summary>
+
+- **MEXT Scholarship**, Government of Japan, for PhD study at the University of Tokyo
+- **ATT-IFDC Exceptional Scholarship**, International Fertilizer Development Center, for MPhil research
+- FAO eLearning Academy badges: SDG 2.1.2 and the Food Insecurity Experience Scale (FIES); Resilience Index Measurement and Analysis (RIMA); Theory-Based Impact Evaluation for Rural Poverty Reduction
+- Manuscript reviewer: *Journal of Agriculture and Food Research*, *Sustainable Futures*
+- Languages: English (fluent), Gurune/Frafra (native), Dagbani and Twi (very good), French and Japanese (basic)
+
+</details>
 
 ---
 
-Feel free to reach out if you're interested in collaboration or have any inquiries!
-
-*********************
-### OPTION 2
-************************
-# 👋 Hello, I'm David Atinga
-
-I'm an applied economist with over 5 years of experience in applied research, impact evaluation, and consulting. My work is deeply rooted in the fields of Agricultural Economics, Development Economics, and Policy Analysis, where I utilize advanced econometric methods to provide insights and solutions that drive impactful decisions.
-
-## 🔬 What I Do
-- **Research & Development:** Specializing in applied microeconomics, I focus on project evaluation, policy analysis, and understanding the economic impacts of agricultural technologies.
-- **Survey Design & Data Management:** I have extensive experience designing and managing surveys, ensuring the highest standards of data quality, and conducting robust data analysis using tools like Stata, R, and SPSS.
-- **Program Evaluation:** I've contributed to various international development projects, evaluating programs and strategies to enhance their effectiveness and sustainability.
-
-## 📚 Academic Background
-- **PhD in Economics** | The University of Tokyo, Japan
-- **MPhil in Agricultural Economics** | University for Development Studies, Ghana
-- **BA in Economics & Entrepreneurship Development** | University for Development Studies, Ghana
-
-## 📈 Current Focus
-I am currently engaged in analyzing the economic impacts of climate change on agricultural practices, with a particular interest in how severe weather influences farmers' decisions and technology adoption.
-
-## 🌐 Explore More
-Visit my [portfolio](https://atingad.netlify.app/) to learn more about my work, publications, and projects.
--->
+📫 Open to research, impact evaluation and development data roles in the US, Ghana and internationally. US permanent resident, authorized to work without sponsorship. Reach me at **atingad@gmail.com** or through my [portfolio](https://davidatinga.netlify.app/).
